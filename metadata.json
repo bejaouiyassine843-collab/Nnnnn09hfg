@@ -1,0 +1,6 @@
+{
+  "name": "سهل - اتصال لكبار السن",
+  "description": "تطبيق اتصال بصرى وصوتي مبسط بالكامل مخصص لكبار السن الذين لا يقرؤون ولا يكتبون.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
